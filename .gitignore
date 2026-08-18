@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic / helper files
+powershell.cmd
+
+# Dependency directories
+node_modules/
+dist/
+dist-isolation/
+
+# Stores & Environment
+.DS_Store
+*.local
+.env
+.env.*
+
+# Editor directories
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
